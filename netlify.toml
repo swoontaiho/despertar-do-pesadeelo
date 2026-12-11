@@ -1,0 +1,18 @@
+# Configuração do Netlify (o site é a pasta "pwa"; a API fica em netlify/functions).
+[build]
+  publish = "pwa"
+  functions = "netlify/functions"
+  command = ""
+
+[build.environment]
+  NODE_VERSION = "22"
+  NPM_FLAGS = "--omit=dev"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+    Service-Worker-Allowed = "/"

@@ -1,0 +1,26 @@
+{
+  "name": "despertar-do-pesadelo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Despertar do Pesadelo — site (PWA) + servidor que fala com o banco Neon",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "vapid": "node scripts/vapid.js",
+    "migrate": "node scripts/migrate-from-supabase.js",
+    "test": "node test/run.js && node test/netlify.js && node test/rt-shim.js && node test/e2e.js",
+    "test:api": "node test/run.js && node test/netlify.js"
+  },
+  "dependencies": {
+    "ably": "^2.30.0",
+    "pg": "^8.23.1",
+    "web-push": "^4.0.0",
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "embedded-postgres": "^19.0.0-beta.20"
+  }
+}
