@@ -113,3 +113,8 @@ Estão em `server/perms.js`:
 ## Observação de segurança
 
 As contas de jogador (`jogador_…`) guardam senha com hash e são legíveis por todos, porque o app confere a senha no navegador. Já era assim no Supabase. Para endurecer depois, o próximo passo é mover essa conferência para o servidor.
+
+
+## Se você mudar algo na pasta `server/`
+A API roda no Netlify a partir de um arquivo já pronto: `netlify/lib/server.bundle.mjs`.
+Depois de mudar qualquer coisa em `server/`, rode `npm run build:netlify` e envie o arquivo novo ao GitHub.

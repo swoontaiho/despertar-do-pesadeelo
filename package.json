@@ -12,7 +12,8 @@
     "vapid": "node scripts/vapid.js",
     "migrate": "node scripts/migrate-from-supabase.js",
     "test": "node test/run.js && node test/netlify.js && node test/rt-shim.js && node test/e2e.js",
-    "test:api": "node test/run.js && node test/netlify.js"
+    "test:api": "node test/run.js && node test/netlify.js",
+    "build:netlify": "node scripts/build-netlify.js"
   },
   "dependencies": {
     "ably": "^2.30.0",
@@ -21,6 +22,7 @@
     "ws": "^8.23.2"
   },
   "devDependencies": {
-    "embedded-postgres": "^19.0.0-beta.20"
+    "embedded-postgres": "^19.0.0-beta.20",
+    "esbuild": "^0.28.2"
   }
 }
